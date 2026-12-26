@@ -18,7 +18,7 @@ I work on clinical AI systems at Cohere Health and conduct independent research 
 - **LLM Judge Reliability Degrades Unevenly With Context: A Cross-Model Empirical Study** — Accepted (Poster), First Workshop on Evaluating LLMs for Specialized Domains (Eval4SD), GSCL KONVENS 2026.  
   [Code](https://github.com/boriskundu/llm-as-judges-comparison)
 
-- **Computer Vision** — Springer LNCS, Advances in Visual Computing 2009.  
+- **CDIS: Circle Density Based Iris Segmentation** — Contemporary Computing (IC3 2009), Communications in Computer and Information Science, vol. 40, Springer.
   [Publication](https://link.springer.com/chapter/10.1007/978-3-642-03547-0_28)
 
 **ORCID:** [0009-0004-8287-8665](https://orcid.org/0009-0004-8287-8665)
