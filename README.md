@@ -1,7 +1,7 @@
 
 # Boris Kundu
 
-Senior Machine Learning Engineer | Independent Researcher in NLP, ML, and Deep Learning
+Senior Applied Scientist | Independent Researcher in NLP, ML, and Deep Learning
 
 I work on clinical AI systems at Cohere Health and conduct independent research in natural language processing, machine learning, and deep learning.
 
