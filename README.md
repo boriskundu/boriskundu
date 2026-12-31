@@ -15,7 +15,7 @@ I work on clinical AI systems at Cohere Health and conduct independent research 
 - **Failure Modes of Imperfect Relational Context in LLM Document Extraction** — Published in the Proceedings of the NORA 2026 Workshop at AACL-IJCNLP 2026. 
   [Paper (ACL Anthology)](https://aclanthology.org/2026.nora-1.3/) | [Code](https://github.com/boriskundu/relational-context-failure-modes)
 
-- **LLM Judge Reliability Degrades Unevenly With Context: A Cross-Model Empirical Study** — Accepted (Poster), First Workshop on Evaluating LLMs for Specialized Domains (Eval4SD), GSCL KONVENS 2026.  
+- **LLM Judge Reliability Degrades Unevenly With Context: A Cross-Model Empirical Study** — Accepted (Poster), First Workshop on Evaluating LLMs for Specialized Domains (Eval4SD), GSCL KONVENS 2026. Tracking [issue](https://github.com/acl-org/acl-anthology/issues/9961) for publication. 
   [Code](https://github.com/boriskundu/llm-as-judges-comparison)
 
 - **CDIS: Circle Density Based Iris Segmentation** — Contemporary Computing (IC3 2009), Communications in Computer and Information Science, vol. 40, Springer.
