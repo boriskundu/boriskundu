@@ -1,9 +1,9 @@
 
 # Boris Kundu
 
-Senior Applied Scientist | Independent Researcher in Natural Language Processing (NLP) and Computer Vision (CV)
+Senior Applied Scientist | Independent Researcher in NLP and Generative AI for Healthcare
 
-I work on clinical AI systems at Cohere Health and conduct independent research in natural language processing, machine learning, and deep learning.
+I build clinical AI systems at Cohere Health. Independently, I research how reliably large language models extract, judge and use information, especially in clinical text, and I build open tools to test them.
 
 ## Education
 
